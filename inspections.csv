@@ -1,0 +1,12 @@
+unit_id,attempt,result,defect
+SG001,1,PASS,
+SG002,1,PASS,
+SG003,1,FAIL,Missing label
+SG004,1,PASS,
+SG005,1,FAIL,Missing label
+SG006,1,PASS,
+SG003,2,PASS,
+SG005,2,PASS,
+SG007,1,FAIL,Incorrect component
+SG007,2,FAIL,Missing label
+SG007,3,PASS,
